@@ -1,5 +1,24 @@
 const projects = [
   {
+    name: 'BeReal: Real Challenge Feature Proposal',
+    date: 'Spring 2026',
+    stack: ['Product Strategy', 'User Research', 'Competitive Analysis', 'Figma', 'PRD'],
+    bullets: [
+      'Mapped a 6-stage user journey and benchmarked 4 competitors, identifying retention gaps behind a 60% MAU decline',
+      'Produced a PRD, 10-screen prototype, and RICE-scored roadmap across 7 feature ideas to address content fatigue for 40M+ users',
+      'Facilitated a 7-person focus group, analyzing 35+ quotes to deliver a report backed by a 3.9/5 authenticity and 80% retention signal',
+      'Pitched a data-backed feature recommendation synthesizing user research, competitive benchmarking, and focus group findings to a product team audience',
+    ],
+    metrics: [
+      { val: '40M+', label: 'Users targeted' },
+      { val: '80%', label: 'Retention signal' },
+      { val: '7', label: 'Features RICE-scored' },
+      { val: '3.9/5', label: 'Authenticity score' },
+    ],
+    github: 'https://docs.google.com/document/d/1g7C0Jw-drpAed0UI-KJ3DdHBBcn-kHn4Uso34Gqsswg/edit?usp=sharing',
+    linkLabel: 'Case Study ↗',
+  },
+  {
     name: 'iDetect',
     date: 'Spring 2026',
     stack: ['Product Strategy', 'Figma', 'User Research', 'Agile/Scrum', 'Healthcare Tech'],
@@ -16,25 +35,6 @@ const projects = [
       { val: '14', label: 'Team members' },
     ],
     github: 'https://github.com/AshwinP10/LLS',
-  },
-  {
-    name: 'BeReal: Real Challenge Feature Proposal',
-    date: 'Spring 2026',
-    stack: ['Product Strategy', 'User Research', 'Competitive Analysis', 'Figma', 'PRD'],
-    bullets: [
-      'Mapped a 6-stage user journey and benchmarked 4 competitors, identifying retention gaps behind a 60% MAU decline',
-      'Produced a PRD, 10-screen prototype, and RICE-scored roadmap across 7 feature ideas to address content fatigue for 40M+ users',
-      'Facilitated a 7-person focus group, analyzing 35+ quotes to deliver a report backed by a 3.9/5 authenticity and 80% retention signal',
-      'Pitched a data-backed feature recommendation synthesizing user research, competitive benchmarking, and focus group findings to a product team audience',
-    ],
-    metrics: [
-      { val: '40M+', label: 'Users targeted' },
-      { val: '60%', label: 'MAU decline' },
-      { val: '7', label: 'Features RICE-scored' },
-      { val: '3.9/5', label: 'Authenticity score' },
-    ],
-    github: 'https://docs.google.com/document/d/1g7C0Jw-drpAed0UI-KJ3DdHBBcn-kHn4Uso34Gqsswg/edit?usp=sharing',
-    linkLabel: 'Case Study ↗',
   },
   {
     name: 'UT Marketplace',
