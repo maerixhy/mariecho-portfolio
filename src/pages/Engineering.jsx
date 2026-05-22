@@ -1,5 +1,23 @@
 const projects = [
   {
+    name: 'Canary (In Progress)',
+    date: 'Summer 2026',
+    stack: ['Python', 'Flask', 'Gemini 2.5 Flash', 'Elasticsearch', 'Google ADK'],
+    bullets: [
+      'Integrated Gemini 2.5 Flash (Vertex AI) for stage-aware structured company risk inference achieving <5% JSON parse failure rate',
+      'Implemented RAG pattern injecting prior Elasticsearch signals as query enabling compounding signal memory across sessions',
+      'Deployed Elastic Cloud Serverless with 6-field schema and wired Google ADK McpToolset to Elastic MCP server for retrieval',
+      'Designed 5-tier risk scoring system across 4 parallel signal streams and built concurrent async query analysis without UI blocking',
+    ],
+    metrics: [
+      { val: '<5%', label: 'JSON parse failures' },
+      { val: '5-tier', label: 'Risk scoring' },
+      { val: '4', label: 'Signal streams' },
+      { val: '6-field', label: 'Elastic schema' },
+    ],
+    github: 'https://github.com/maerixhy/Canary',
+  },
+  {
     name: 'OcuMind',
     date: 'Spring 2026',
     stack: ['Python', 'Flask', 'MediaPipe', 'OpenCV'],
