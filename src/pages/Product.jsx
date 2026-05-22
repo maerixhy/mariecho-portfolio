@@ -1,5 +1,24 @@
 const projects = [
   {
+    name: 'Amazon: 90-Day HR Navigator Intervention',
+    date: 'Spring 2026',
+    stack: ['Product Strategy', 'Python/NLP', 'Data Analysis', 'User Research', 'GTM Strategy'],
+    bullets: [
+      'Synthesized 135+ employee reviews and transcripts using Python NLP, identifying 3 attrition themes driving 150% annual turnover',
+      'Mapped friction across 2 data sources and 3 workforce themes via root cause analysis, tracing HR system failures to operating model gaps',
+      'Segmented 5 workforce cohorts via priority scoring, pinpointing highest-risk group and designing a 90-day pilot rollout intervention',
+      'Delivered executive pitch recommending HR Navigator program targeting the $4K-per-hire replacement cost across 175 US FCs',
+    ],
+    metrics: [
+      { val: '135+', label: 'Reviews analyzed' },
+      { val: '150%', label: 'Annual turnover' },
+      { val: '5', label: 'Cohorts segmented' },
+      { val: '175', label: 'US FCs targeted' },
+    ],
+    github: 'https://docs.google.com/document/d/1MiOLYfPvoXjh48SMEQ_Ds3FnhTByvXRVxKh4ZBSD9Dc/edit?usp=sharing',
+    linkLabel: 'Case Study ↗',
+  },
+  {
     name: 'BeReal: Real Challenge Feature Proposal',
     date: 'Spring 2026',
     stack: ['Product Strategy', 'User Research', 'Competitive Analysis', 'Figma', 'PRD'],
