@@ -132,7 +132,7 @@ function ResumeDropdown() {
       {open && (
         <div style={s.dropdown}>
           <a
-            href="/resume-swe.pdf"
+            href="/marie_cho_resume_swe.pdf"
             download="marie_cho_resume_swe.pdf"
             style={s.dropdownItem}
             onMouseEnter={e => { e.currentTarget.style.background = 'var(--accent-light)'; e.currentTarget.style.color = 'var(--accent)' }}
@@ -142,7 +142,7 @@ function ResumeDropdown() {
             Software Engineering Resume ↓
           </a>
           <a
-            href="/resume-pm.pdf"
+            href="/marie_cho_resume_pm.pdf"
             download="marie_cho_resume_pm.pdf"
             style={s.dropdownItem}
             onMouseEnter={e => { e.currentTarget.style.background = 'var(--accent-light)'; e.currentTarget.style.color = 'var(--accent)' }}

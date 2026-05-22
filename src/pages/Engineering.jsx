@@ -287,7 +287,7 @@ export default function Engineering() {
         </h2>
         <p style={s.sub}>Systems, apps, and everything in between.</p>
         <a
-          href="/resume-swe.pdf"
+          href="/marie_cho_resume_swe.pdf"
           download="marie_cho_resume_swe.pdf"
           style={{
             display: 'inline-flex',

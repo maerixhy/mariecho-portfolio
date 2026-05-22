@@ -281,7 +281,7 @@ export default function Product() {
         </h2>
         <p style={s.sub}>Roadmaps, strategy, and products shipped end to end.</p>
         <a
-          href="/resume-pm.pdf"
+          href="/marie_cho_resume_pm.pdf"
           download="marie_cho_resume_pm.pdf"
           style={{
             display: 'inline-flex',
