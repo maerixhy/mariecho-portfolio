@@ -1,6 +1,6 @@
 const projects = [
   {
-    name: 'Canary (In Progress)',
+    name: 'Canary',
     date: 'Summer 2026',
     stack: ['Python', 'Flask', 'Gemini 2.5 Flash', 'Elasticsearch', 'Google ADK'],
     bullets: [
@@ -16,6 +16,7 @@ const projects = [
       { val: '6-field', label: 'Elastic schema' },
     ],
     github: 'https://github.com/maerixhy/Canary',
+    demo: 'https://canary-690353627818.us-central1.run.app/',
   },
   {
     name: 'OcuMind',
@@ -262,16 +263,30 @@ function ProjectCard({ p }) {
           <div style={s.stack}>
             {p.stack.map(t => <span key={t} style={s.stackTag}>{t}</span>)}
           </div>
-          <a
-            href={p.github}
-            target="_blank"
-            rel="noreferrer"
-            style={s.githubLink}
-            onMouseEnter={e => { e.currentTarget.style.background = 'var(--accent-light)' }}
-            onMouseLeave={e => { e.currentTarget.style.background = 'transparent' }}
-          >
-            GitHub ↗
-          </a>
+          <div style={{ display: 'flex', gap: '0.4rem' }}>
+            {p.demo && (
+              <a
+                href={p.demo}
+                target="_blank"
+                rel="noreferrer"
+                style={s.githubLink}
+                onMouseEnter={e => { e.currentTarget.style.background = 'var(--accent-light)' }}
+                onMouseLeave={e => { e.currentTarget.style.background = 'transparent' }}
+              >
+                Live Demo ↗
+              </a>
+            )}
+            <a
+              href={p.github}
+              target="_blank"
+              rel="noreferrer"
+              style={s.githubLink}
+              onMouseEnter={e => { e.currentTarget.style.background = 'var(--accent-light)' }}
+              onMouseLeave={e => { e.currentTarget.style.background = 'transparent' }}
+            >
+              GitHub ↗
+            </a>
+          </div>
         </div>
       </div>
     </div>
