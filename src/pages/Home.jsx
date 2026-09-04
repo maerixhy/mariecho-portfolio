@@ -280,22 +280,22 @@ export default function Home() {
             Marie Cho
           </h1>
           <div style={s.tagsRow}>
-            <span style={s.eyebrow}>SWE Intern @ Citi</span>
+            <span style={s.eyebrow}>Prev @ Citi</span>
             <span style={s.eyebrowNeutral}>Austin, TX</span>
             <span style={s.eyebrowNeutral}>CS + Business</span>
           </div>
           <p style={s.bio}>
-            Hello! I’m in the Texas CSB (Computer Science & Business) Honors program at UT Austin, 
-            where I’m passionate about figuring out how tech, data, and strategy come together to build 
-            things people actually use and love.
+            Hello! I’m in the Texas CSB (Computer Science & Business) Honors program at UT Austin,
+            where I build software systems end to end, from ML pipelines and OS kernels to
+            full-stack web apps and Chrome extensions used by tens of thousands of people.
 
-            I’m especially interested in AI/ML for product innovation and how those tools can shape 
-            smarter decisions and better user experiences. My strengths are in technical product management, 
-            software development, and thinking through problems from both an engineering and business lens.
+            I’m especially interested in applying AI/ML to real engineering problems, and I care
+            about understanding systems at all levels, not just using them. My strengths are in
+            software development, systems programming, and machine learning.
 
-            Always trying to build cool stuff, learn fast, and work with people who care about what they’re 
-            making. Let’s chat!
-            
+            Always trying to build cool stuff, learn fast, and work with people who care about what they’re
+            making. Let’s connect!
+
           </p>
           <div style={s.linksRow}>
             <a
@@ -331,12 +331,10 @@ export default function Home() {
             <p style={s.aboutLabel}>Background</p>
             <p style={s.aboutText}>
               I'm pursuing a dual degree in Computer Science (Honors) and Business Administration
-              (Canfield Business Honors) at UT Austin, graduating May 2028. On the engineering side,
-              I've built everything from OS kernels and compiler toolchains to full-stack web apps and
-              ML pipelines — I care about understanding systems at a low level, not just using them.
-              On the product side, I lead cross-functional teams, run user research, and ship roadmaps
-              that balance technical feasibility with real user impact. I surround myself with work
-              where both worlds come together and with enthusiasm for hard problems.
+              (Canfield Business Honors) at UT Austin, graduating May 2028. I've built many projects
+              from OS kernels and compiler toolchains to full-stack web apps, ML pipelines, and
+              cloud infrastructure. I care most about understanding systems from angles and while I'm very interested
+              in the growing AI/ML industry, and I'm always looking for hard technical problems to dig into in any area.
             </p>
           </div>
           <div>

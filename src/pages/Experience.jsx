@@ -1,12 +1,26 @@
 const work = [
   {
+    company: 'Google',
+    logo: { bg: '#fff', color: '#4285F4', text: 'G', img: '/logos/google.png' },
+    role: 'Client Project Lead',
+    dates: 'September 2026 – Present',
+    location: 'Austin, TX',
+    bullets: [
+      'Lead AlloyDB Cloud: Add support for OpenTelemetry for AlloyDB Connectors project for Texas Convergent',
+    ],
+    tags: ['Software Engineering', 'Cloud', 'OpenTelemetry'],
+  },
+  {
     company: 'Citigroup',
     logo: { bg: '#fff', color: '#003DA5', text: 'C', img: '/logos/citi.png' },
     role: 'Software Engineering Intern',
     dates: 'June 2026 – August 2026',
     location: 'Irving, TX',
-    bullets: [],
-    note: 'Incoming — excited to start this summer!',
+    bullets: [
+      'Engineered and deployed an internal automation tool in JavaScript/Node.js, reducing a ~10 minute manual workflow to <1 minute',
+      'Automated loan data retrieval and calculations from a single loan identifier, eliminating manual navigation across mortgage systems',
+      'Incorporated OCR and image-processing pipelines to extract data from 10+ scanned loan documents across 25-200 fields per loan',
+    ],
     tags: ['Software Engineering'],
   },
   {
@@ -35,19 +49,6 @@ const work = [
       'Enhanced AI recommendations by integrating three visual ML signals, targeting a 30% relevance lift and 15% CTR increase',
     ],
     tags: ['Product Management', 'AI/ML', 'Product Strategy', 'User Research'],
-  },
-  {
-    company: 'WhatsGoodATX',
-    logo: { bg: '#1A8FD1', color: '#fff', text: 'W', img: '/logos/whatsgoodatx.png' },
-    role: 'Product Management Intern',
-    dates: 'September 2025 – December 2025',
-    location: 'Austin, TX',
-    bullets: [
-      'Conducted competitive analysis of three event-discovery apps, benchmarking DAU, D7 retention, and API latency to identify gaps',
-      'Secured partnerships with 20+ local businesses through outreach to 300+ vendors, shaping a localized marketplace growth strategy',
-      'Ran 8-week AI-assisted TikTok growth experiment, generating 640K+ views, 16K followers, and ~22% increase in app downloads',
-    ],
-    tags: ['Product Management', 'Growth', 'Competitive Analysis', 'GTM Strategy'],
   },
   {
     company: 'AiKYNETIX',

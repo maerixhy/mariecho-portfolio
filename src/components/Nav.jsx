@@ -1,4 +1,3 @@
-import { useState, useRef, useEffect } from 'react'
 import { NavLink } from 'react-router-dom'
 
 const s = {
@@ -57,31 +56,6 @@ const s = {
     gap: '4px',
     fontFamily: 'var(--font-sans)',
   },
-  dropdownWrap: {
-    position: 'relative',
-  },
-  dropdown: {
-    position: 'absolute',
-    top: 'calc(100% + 6px)',
-    right: 0,
-    background: 'rgba(250,247,244,0.98)',
-    border: '1px solid var(--border)',
-    borderRadius: '12px',
-    boxShadow: '0 8px 24px rgba(26,23,20,0.12)',
-    overflow: 'hidden',
-    minWidth: '210px',
-    zIndex: 200,
-  },
-  dropdownItem: {
-    display: 'block',
-    padding: '10px 16px',
-    fontSize: '13px',
-    color: 'var(--text-muted)',
-    textDecoration: 'none',
-    fontWeight: 500,
-    transition: 'background 0.15s, color 0.15s',
-    whiteSpace: 'nowrap',
-  },
 }
 
 const linkStyle = ({ isActive }) => ({
@@ -97,66 +71,6 @@ const linkStyle = ({ isActive }) => ({
   transition: 'all 0.2s',
 })
 
-function ResumeDropdown() {
-  const [open, setOpen] = useState(false)
-  const ref = useRef(null)
-
-  useEffect(() => {
-    function handleClick(e) {
-      if (ref.current && !ref.current.contains(e.target)) setOpen(false)
-    }
-    document.addEventListener('mousedown', handleClick)
-    return () => document.removeEventListener('mousedown', handleClick)
-  }, [])
-
-  return (
-    <div style={s.dropdownWrap} ref={ref}>
-      <button
-        style={s.resumeBtn}
-        onClick={() => setOpen(o => !o)}
-        onMouseEnter={e => {
-          e.currentTarget.style.color = 'var(--accent)'
-          e.currentTarget.style.background = 'var(--accent-light)'
-          e.currentTarget.style.border = '1px solid var(--border-accent)'
-        }}
-        onMouseLeave={e => {
-          if (!open) {
-            e.currentTarget.style.color = 'var(--text-muted)'
-            e.currentTarget.style.background = 'transparent'
-            e.currentTarget.style.border = '1px solid transparent'
-          }
-        }}
-      >
-        Resume <span style={{ fontSize: '10px', opacity: 0.7 }}>{open ? '▲' : '▼'}</span>
-      </button>
-      {open && (
-        <div style={s.dropdown}>
-          <a
-            href="/marie_cho_resume_swe.pdf"
-            download="marie_cho_resume_swe.pdf"
-            style={s.dropdownItem}
-            onMouseEnter={e => { e.currentTarget.style.background = 'var(--accent-light)'; e.currentTarget.style.color = 'var(--accent)' }}
-            onMouseLeave={e => { e.currentTarget.style.background = 'transparent'; e.currentTarget.style.color = 'var(--text-muted)' }}
-            onClick={() => setOpen(false)}
-          >
-            Software Engineering Resume ↓
-          </a>
-          <a
-            href="/marie_cho_resume_pm.pdf"
-            download="marie_cho_resume_pm.pdf"
-            style={s.dropdownItem}
-            onMouseEnter={e => { e.currentTarget.style.background = 'var(--accent-light)'; e.currentTarget.style.color = 'var(--accent)' }}
-            onMouseLeave={e => { e.currentTarget.style.background = 'transparent'; e.currentTarget.style.color = 'var(--text-muted)' }}
-            onClick={() => setOpen(false)}
-          >
-            Product Management Resume ↓
-          </a>
-        </div>
-      )}
-    </div>
-  )
-}
-
 export default function Nav() {
   return (
     <nav style={s.nav}>
@@ -166,9 +80,24 @@ export default function Nav() {
       <div style={s.links}>
         <NavLink to="/" end style={linkStyle}>Home</NavLink>
         <NavLink to="/experience" style={linkStyle}>Experience</NavLink>
-        <NavLink to="/engineering" style={linkStyle}>Engineering</NavLink>
-        <NavLink to="/product" style={linkStyle}>Product</NavLink>
-        <ResumeDropdown />
+        <NavLink to="/engineering" style={linkStyle}>Projects</NavLink>
+        <a
+          href="/marie_cho_resume_swe.pdf"
+          download="marie_cho_resume_swe.pdf"
+          style={s.resumeBtn}
+          onMouseEnter={e => {
+            e.currentTarget.style.color = 'var(--accent)'
+            e.currentTarget.style.background = 'var(--accent-light)'
+            e.currentTarget.style.border = '1px solid var(--border-accent)'
+          }}
+          onMouseLeave={e => {
+            e.currentTarget.style.color = 'var(--text-muted)'
+            e.currentTarget.style.background = 'transparent'
+            e.currentTarget.style.border = '1px solid transparent'
+          }}
+        >
+          Resume ↓
+        </a>
       </div>
     </nav>
   )
