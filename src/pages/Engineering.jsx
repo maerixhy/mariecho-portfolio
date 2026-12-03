@@ -1,5 +1,23 @@
 const projects = [
   {
+    name: 'UT Registration Plus',
+    date: 'Spring 2026 – Present',
+    stack: ['React', 'TypeScript', 'Vite'],
+    bullets: [
+      'Built React/TypeScript components for an open-source Chrome extension serving 60K+ users with 99.2% uptime and 4.9 rating',
+      'Implemented content-script messaging and DOM injection to sync live course data in real time across the UT Course Catalog',
+      'Resolved 62+ GitHub issues across 11 production releases, enforcing strict CI checks and Biome linting on all merged pull requests',
+      'Shipped state-managed features directly informed by 200+ reviews and bug reports, reducing scheduling-conflict issues by 30%',
+    ],
+    metrics: [
+      { val: '60K+', label: 'Users' },
+      { val: '99.2%', label: 'Uptime' },
+      { val: '62+', label: 'Issues resolved' },
+      { val: '30%', label: 'Fewer conflict issues' },
+    ],
+    github: 'https://github.com/Longhorn-Developers/UT-Registration-Plus',
+  },
+  {
     name: 'Canary',
     date: 'Summer 2026',
     stack: ['Python', 'Flask', 'Gemini 2.5 Flash', 'Elasticsearch', 'Google ADK'],
@@ -25,7 +43,7 @@ const projects = [
     bullets: [
       'Built real-time gaze pipeline using MediaPipe and OpenCV, streaming calibrated eye data at 30 FPS with <50ms end-to-end latency',
       'Engineered MAD calibration system tracking four ocular signals (accuracy, smoothness, latency, stability) with JSON/CSV export',
-      'Architected a full-stack Flask app end-to-end supporting 5+ neurological rehabilitation use cases',
+      'Architected and presented a full-stack user-facing Flask application end-to-end supporting 5+ neurological rehabilitation use cases',
     ],
     metrics: [
       { val: '30 FPS', label: 'Eye tracking' },
@@ -39,8 +57,8 @@ const projects = [
     date: 'Fall 2025',
     stack: ['C++', 'C', 'x86 Assembly'],
     bullets: [
-      'Implemented 4+ kernel-level auth syscalls to support concurrent multi-process security contexts with 99%+ deterministic coverage',
-      'Reduced execution overhead by 30% through low-level performance profiling and iterative optimization of runtime components',
+      'Implemented 4+ kernel-level auth syscalls to support concurrent multi-process memory contexts with 99%+ deterministic coverage',
+      'Reduced execution overhead by 30% through low-level performance profiling and iterative optimization of scheduling components',
       'Benchmarked security primitives across 10+ workloads, identifying 3 bottlenecks and cutting average syscall latency by 25%',
     ],
     metrics: [
